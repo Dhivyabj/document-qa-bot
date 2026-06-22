@@ -1,0 +1,52 @@
+Acme Corporation: Enterprise Information Security & Data Governance Policy
+======================================================================
+Author: Chief Information Security Officer (CISO)
+Approved By: Executive Board of Directors
+Last Revised: August 12, 2025
+Document Status: Approved & Active
+Classification: INTERNAL ONLY
+
+1. Introduction and Objectives
+------------------------------
+This document establishes the mandatory security guidelines and data governance policies for Acme Corporation. The primary objective is to protect Acme's intellectual property, client data, and operational systems from unauthorized access, cyber-attacks, and internal leaks. Adherence to this policy is compulsory for all employees, contractors, interns, and third-party vendors accessing Acme systems. Non-compliance will result in disciplinary action, up to and including termination of contract or employment.
+
+2. Data Classification Framework
+--------------------------------
+Acme classifies information into four distinct tiers, each requiring specific security safeguards:
+
+- Tier 1: Public
+  Information approved for public consumption (e.g., product brochures, press releases). No special storage restrictions.
+  
+- Tier 2: Internal
+  Standard business communication, training materials, and operational guidelines. Restricted to active employees and registered contractors. Must be stored on internal company servers or approved cloud folders.
+  
+- Tier 3: Confidential
+  Sensitive business records, marketing plans, and product source codes. Access is granted on a "need-to-know" basis. Must be encrypted at rest and in transit. Sharing externally requires a signed Non-Disclosure Agreement (NDA).
+  
+- Tier 4: Restricted
+  Highly sensitive records (e.g., M&A negotiations, unannounced financial disclosures, employee health records). Access requires explicit written approval from department heads. Must be stored in isolated, multi-factor authenticated systems.
+
+3. Password and Authentication Rules
+-------------------------------------
+To protect systems against brute-force and credential stuffing attacks, all corporate accounts must enforce the following:
+1. Minimum length of 14 characters.
+2. Must contain at least one uppercase letter, one lowercase letter, one number, and one special character (e.g., !, @, #, $).
+3. Passwords must be changed every 90 days. Re-use of any of the last 6 passwords is prohibited.
+4. Multi-Factor Authentication (MFA) is strictly mandatory for all logins, including VPN connections, email access, and cloud storage systems.
+5. Accounts will be locked for 30 minutes after 5 consecutive failed login attempts.
+
+4. Remote Work Security Standards
+----------------------------------
+Employees working remotely must adhere to the following security protocols:
+1. All remote connections to internal systems must go through the corporate Virtual Private Network (VPN).
+2. Employees are strictly prohibited from using personal devices (laptops, phones, tablets) for company work. Only corporate-issued hardware with pre-installed security agents (EDR) may be used.
+3. Accessing public Wi-Fi networks (e.g., at coffee shops, airports) without activating the corporate VPN is strictly prohibited.
+4. Laptops must never be left unattended in public spaces. Laptops must be locked (Windows Key + L) when stepping away, even in home environments.
+
+5. Incident Response Protocol
+-----------------------------
+In the event of a suspected security breach (e.g., malware infection, suspicious network activity, lost corporate laptop, phishing email click):
+1. Immediately isolate the device (disconnect from Wi-Fi or unplug network cable).
+2. Report the incident to the Security Operations Center (SOC) via email at security-alert@acme.com or call the emergency hotline at extension 9111. Do not attempt to investigate or clean the device yourself.
+3. The SOC will evaluate the breach, determine severity, and initiate containment protocols within 15 minutes of receiving the report.
+4. Department heads must assist in identifying potential data exposure and notify the legal team if Tier 3 or Tier 4 data is involved.

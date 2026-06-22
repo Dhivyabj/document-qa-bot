@@ -1,0 +1,34 @@
+FAQ: The Artemis Program and Lunar Base Operations
+===================================================
+Published By: Global Space Exploration Coalition (GSEC)
+Revision: 3.1
+Date: January 14, 2026
+Classification: Public Information
+
+Q1: What is the Artemis Program?
+A1: The Artemis Program is an ongoing space exploration program led by NASA in collaboration with international partners, including the European Space Agency (ESA), Japan Aerospace Exploration Agency (JAXA), and Canadian Space Agency (CSA). The primary goal is to land the first woman and the next man on the Moon, specifically targeting the lunar South Pole region. Artemis aims to establish a sustainable, long-term human presence on the Moon, which will serve as a stepping stone for future crewed missions to Mars.
+
+Q2: Who are the international partners and what are their contributions?
+A2: The program is highly collaborative:
+- NASA leads the overall system integration, launch operations, and provides the Space Launch System (SLS) and Orion spacecraft.
+- ESA provides the European Service Module (ESM) for Orion, which supplies power, propulsion, and life support systems.
+- JAXA contributes environmental control and life support systems, along with cargo transport capabilities.
+- CSA provides the Canadarm3, a next-generation robotic arm for external maintenance of the Gateway space station.
+- Various private space companies (e.g., SpaceX, Blue Origin) are contracted to provide Human Landing Systems (HLS) and commercial cargo deliveries.
+
+Q3: How does the Space Launch System (SLS) work?
+A3: The SLS is a super heavy-lift launch vehicle designed to propel the Orion spacecraft, its crew, and heavy cargo directly to the Moon. The rocket consists of a core stage powered by four RS-25 liquid engines, assisted by two solid rocket boosters (SRBs) during the first two minutes of flight. Together, they generate a peak thrust of 8.8 million pounds, which is 15% more thrust than the historic Saturn V rocket. Once the boosters and core stage detach, the Interim Cryogenic Propulsion Stage (ICPS) fires to perform the Trans-Lunar Injection (TLI), placing Orion on its trajectory to the Moon.
+
+Q4: What is the Gateway space station?
+A4: The Lunar Gateway is a planned small space station that will orbit the Moon in a unique Near-Rectilinear Halo Orbit (NRHO). Unlike the International Space Station (ISS), the Gateway will not be continuously occupied. It will serve as a communication hub, science laboratory, short-term habitation module, and holding area for rovers and other lunar surface robots. Astronauts arriving from Earth in the Orion spacecraft will dock with the Gateway and then transfer to the Human Landing System (HLS) to descend to the lunar surface.
+
+Q5: Where will the Artemis Base Camp be located and why?
+A5: The Artemis Base Camp will be established near the Shackleton Crater at the lunar South Pole. This location is strategically chosen for two main reasons:
+1. Peaks of eternal light: Certain elevated ridge lines receive continuous or near-continuous sunlight, providing an abundant source of solar energy for power grids.
+2. Permanently shadowed craters: Deep crater floors never receive sunlight, creating cold traps where temperatures remain below -200°C. Scientific probes have confirmed that these craters contain significant deposits of water ice. Water ice can be harvested and processed into liquid water for life support, and split into hydrogen and oxygen to produce rocket fuel.
+
+Q6: What are the main hazards of long-term lunar habitation?
+A6: Lunar base operations face extreme environmental hazards:
+1. Space Radiation: Without a protective atmosphere or magnetic field, astronauts are exposed to solar particle events (SPEs) and galactic cosmic rays (GCRs). Habitat modules must be shielded with thick layers of lunar soil (regolith) or placed inside natural lava tubes.
+2. Lunar Dust (Regolith): Moon dust is highly abrasive, jagged, and electrostatically charged. It clings to spacesuits, degrades mechanical seals, and poses respiratory health risks if tracked inside habitats.
+3. Extreme Temperature Swings: Regions not permanently shadowed experience lunar days and nights that last about 14 Earth days. Temperatures range from 120°C in the sun to -130°C in the shade.

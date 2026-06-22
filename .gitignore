@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+.venv/
+ENV/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local database
+db/
+chroma_db/
+
+# Sensitive key files
+.env
+.env.local
+.env.*.local
+
+# IDE / Editor folders
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
